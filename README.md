@@ -18,6 +18,7 @@ This repository does not contain the source code of GrabDuct Receiver itself. Th
 
 | GrabDuct Receiver | Bundled LGPL libraries | Corresponding source (Release) |
 | --- | --- | --- |
+| v0.3.10 (Windows / macOS) | GStreamer 1.28.8 official binaries (GStreamer, plug-ins, GLib, libnice, JSON-GLib, proxy-libintl, FFmpeg 7.1 for gst-libav), FFmpeg 8.0.1 built by vcpkg (Windows), FFmpeg 8.1.3 (macOS) | [`receiver-v0.3.10`](../../releases/tag/receiver-v0.3.10) |
 | v0.3.9 (Windows / macOS) | GStreamer 1.28.8 official binaries (GStreamer, plug-ins, GLib, libnice, JSON-GLib, proxy-libintl, FFmpeg 7.1 for gst-libav), FFmpeg 8.0.1 built by vcpkg (Windows), FFmpeg 8.1.3 (macOS) | [`receiver-v0.3.9`](../../releases/tag/receiver-v0.3.9) |
 
 各リリースには以下が含まれます / Each release contains:
